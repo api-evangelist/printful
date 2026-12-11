@@ -72,7 +72,7 @@ Printful is a print-on-demand and order-fulfillment platform that lets merchants
 
 Everything profiled for Printful is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/printful/](https://apis.io/providers/printful/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (19)
 
 - [Printful Catalog API](https://apis.io/apis/printful/printful-catalog-api/) — Browse the Printful product catalog, variants, prices, sizes, images, and availability.
 - [Printful Files API](https://apis.io/apis/printful/printful-files-api/) — Upload and retrieve print files in the file library.
@@ -82,6 +82,17 @@ Everything profiled for Printful is published on APIs.io rather than in this rep
 - [Printful Store Products API](https://apis.io/apis/printful/printful-store-products-api/) — Manage products synced into a connected store.
 - [Printful Warehouse API](https://apis.io/apis/printful/printful-warehouse-api/) — List and retrieve merchant-owned warehouse products.
 - [Printful Webhooks API](https://apis.io/apis/printful/printful-webhooks-api/) — Configure webhook endpoints and per-event subscriptions.
+- [Printful Approval Sheets v2 API](https://apis.io/apis/printful/printful-approval-sheets-v2-api/) — Get information about approval sheets.
+- [Printful Catalog v2 API](https://apis.io/apis/printful/printful-catalog-v2-api/) — ## What is a catalog product? A catalog product refers to a blank product and its variants. Each variant can be used as the base for custom designs. Catalog…
+- [Printful Countries v2 API](https://apis.io/apis/printful/printful-countries-v2-api/) — To create an order, you have to use country and state codes to specify the recipient address. Both country code and state code are mandatory for orders to…
+- [Printful Files v2 API](https://apis.io/apis/printful/printful-files-v2-api/) — To avoid the need to upload every file again when the same item is ordered, your print files are stored in the File Library and can be reused. You can use…
+- [Printful Mockup Generator v2 API](https://apis.io/apis/printful/printful-mockup-generator-v2-api/) — This resource is used to visualize how the designed products will look like. Since this is a resource-heavy operation we process the requests…
+- [Printful OAuth Scopes v2 API](https://apis.io/apis/printful/printful-oauth-scopes-v2-api/) — OAuth API allows receiving data for token
+- [Printful Orders v2 API](https://apis.io/apis/printful/printful-orders-v2-api/) — ## Order Building You can create a draft order without order items but you won’t be able to confirm it until at least one order item are added to that…
+- [Printful Shipping Rates v2 API](https://apis.io/apis/printful/printful-shipping-rates-v2-api/) — <div class="alert alert-info"> <p><strong>Note:</strong> The shipping rates endpoints are meant to be called only right before placing an order to display…
+- [Printful Stores v2 API](https://apis.io/apis/printful/printful-stores-v2-api/) — Stores v2
+- [Printful Warehouse Products v2 API](https://apis.io/apis/printful/printful-warehouse-products-v2-api/) — Warehouse Products v2
+- [Printful Webhook v2 API](https://apis.io/apis/printful/printful-webhook-v2-api/) — Webhooks are an API feature that allows your system to receive notifications about certain events. When an event occurs, for example one of the products you…
 
 ### Published properties
 
@@ -92,6 +103,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Printful Agentic Access](https://apis.io/agentic-access/printful/printful-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [Country](https://apis.io/schemas/printful/printful-country/)
+- [File](https://apis.io/schemas/printful/printful-file/)
+- [HateoasLink](https://apis.io/schemas/printful/printful-hateoas-link/)
+- [Paging](https://apis.io/schemas/printful/printful-paging/)
+- [StoreSchema](https://apis.io/schemas/printful/printful-store-schema/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Printful Context](https://apis.io/jsonld/printful/printful-context/)
 
 #### Collections (9)
 
@@ -107,6 +134,12 @@ Postman and Open Collection request collections.
 - [Printful Catalog Warehouse API](https://apis.io/collections/printful/open-printful-warehouse-api/)
 - [Printful Catalog Webhooks API](https://apis.io/collections/printful/open-printful-webhooks-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Printful API Rules](https://apis.io/rules/printful/printful-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -114,6 +147,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Printful Authentication](https://apis.io/security/printful/printful-authentication/)
 - [Printful Domain Security](https://apis.io/security/printful/printful-domain-security/)
 - [Printful Vulnerability Disclosure](https://apis.io/security/printful/printful-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Printful Scopes](https://apis.io/scopes/printful/printful-scopes/)
 
 #### Plans and pricing (2)
 
@@ -140,24 +179,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.printful.com)
 - [Documentation](https://developers.printful.com/docs/)
+- [Getting started](https://www.printful.com/blog/getting-started-with-printful-and-prestashop)
 - [Pricing](https://www.printful.com/pricing)
+- [Support](https://help.printful.com/hc/en-us)
 - [Blog](https://www.printful.com/blog/feed)
+- [Security](https://developers.printful.com/docs/#tag/Other-resources)
+- [Terms of service](https://www.printful.com/policies/terms-of-service)
+- [Privacy policy](https://www.printful.com/policies/privacy)
 - [GitHub](https://github.com/printful)
 
 ## API Evangelist rating
 
-**Kin Score 41.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 46.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 44.7 |
+| Discoverability | 73.2 |
+| Contract quality | 50.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 42.1 |
+| Access clarity | 40.4 |
 
-**Agent readiness 22.4** — agent-aware
+**Agent readiness 27.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,7 +211,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -182,6 +226,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
